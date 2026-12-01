@@ -56,7 +56,7 @@ The dataset contains customer information such as:
 ## 🚀 How to Run
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/anupam-000/smartcart_clustering_system
 cd SmartCart-Customer-Segmentation
 
 pip install pandas numpy matplotlib seaborn scikit-learn kneed
